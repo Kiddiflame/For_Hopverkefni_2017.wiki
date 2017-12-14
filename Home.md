@@ -1,4 +1,4 @@
-#Spurningaleikur
+# Spurningaleikur
 
 <br>Nota klasasafn til að halda utan um mismunandi keyrslunar sem gerast í leiknum
 <br>BtNode heldur utan um spurningarnar og mismunandi hlutina sem tölvan segir við mann
