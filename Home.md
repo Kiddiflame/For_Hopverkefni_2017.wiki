@@ -8,3 +8,9 @@
 --Uppfærslur sem má hafa seinna--
 <br> Mistókst að hafa visual element, vill bæta það við
 <br> Vill láta spurningarnar skrifast inn í textaskjal svo leikurinn heldur utan um allt fyrir utan notandann sjálfan
+<br> Vill nýta kóðann með TCP/IP þar sem það mistókst, svo ég einbeitti mér að functionality í kóðanum
+
+--Hlutir sem mistókst að hafa með--
+<br>TCP/IP element
+<br>Visual aspect með kóðanum
+<br>Skrifun í textaskjal til að save-a spurningar og svör
